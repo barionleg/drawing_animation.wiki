@@ -1,4 +1,4 @@
-Welcome to the drawing_animation wiki!
+[Welcome to the drawing_animation wiki!](https://github.com/barionleg/drawing_animation/wiki/Home/)
 
 need work on 
 
